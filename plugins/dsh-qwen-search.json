@@ -1,0 +1,29 @@
+{
+  "name": "dsh-qwen-search",
+  "version": "0.6.1",
+  "title": {
+    "zh": "Qwen 联网搜索",
+    "en": "Qwen Web Search"
+  },
+  "summary": {
+    "zh": "WorkBuddy 优先的联网搜索路由：有 WorkBuddy 登录态时直接走 WorkBuddy（快、带摘要），否则按模型路由回退千问 Token Plan / DeepSeek 官方搜索；支持网页抓取、内置 WorkBuddy 浏览器登录与多账号管理，设置界面适配手机窄屏。可用于 DSH Go 与桌面 DSH。",
+    "en": "WorkBuddy-first web search router for DSH: fast structured sources when a WorkBuddy account is available, falling back by model route to Qwen Token Plan or DeepSeek official search; includes web page fetch, built-in WorkBuddy browser login, multi-account management, and a mobile-friendly settings UI. Works on DSH Go and desktop DSH."
+  },
+  "category": "search",
+  "tags": [
+    "web-search",
+    "android"
+  ],
+  "keywords": [
+    "千问",
+    "Qwen",
+    "联网搜索",
+    "WorkBuddy",
+    "web search",
+    "token plan",
+    "fallback",
+    "账号登录"
+  ],
+  "screenshots": [],
+  "homepage": "https://github.com/WalkerFrame/dsh-qwen-search"
+}
