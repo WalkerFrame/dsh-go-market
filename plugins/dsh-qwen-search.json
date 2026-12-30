@@ -1,13 +1,13 @@
 {
   "name": "dsh-qwen-search",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "title": {
     "zh": "Qwen 联网搜索",
     "en": "Qwen Web Search"
   },
   "summary": {
-    "zh": "WorkBuddy 优先的联网搜索路由：有 WorkBuddy 登录态时直接走 WorkBuddy（快、带摘要），否则按模型路由回退千问 Token Plan / DeepSeek 官方搜索；支持网页抓取、内置 WorkBuddy 浏览器登录与多账号管理，并提供 DSH Go 原生面板（自动启用 WorkBuddy 积分搜索）；设置界面适配手机窄屏。",
-    "en": "WorkBuddy-first web search router for DSH: fast structured sources when a WorkBuddy account is available, falling back by model route to Qwen Token Plan or DeepSeek official search; includes web page fetch, built-in WorkBuddy browser login, multi-account management, and a DSH Go native panel that enables WorkBuddy credit search automatically; mobile-friendly settings."
+    "zh": "WorkBuddy 优先的联网搜索路由：优先使用本插件自己登录的 WorkBuddy 账号，否则按模型路由回退千问 Token Plan / DeepSeek 官方搜索；支持网页抓取、独立的 DSH Go 原生面板（自带 WorkBuddy 登录、添加/切换/退出/删除账号、搜索开关），不依赖也不修改 dsh-go-workbuddy；设置界面适配手机窄屏。",
+    "en": "WorkBuddy-first web search router for DSH: prefers WorkBuddy accounts signed in through this plugin, then falls back by model route to Qwen Token Plan or DeepSeek official search; includes web page fetch and an independent DSH Go native panel with its own WorkBuddy login and add/switch/sign out/delete account controls, with no dependency on or changes to dsh-go-workbuddy; mobile-friendly settings."
   },
   "category": "search",
   "tags": [
