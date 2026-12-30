@@ -1,6 +1,6 @@
 {
   "name": "dsh-qwen-search",
-  "version": "0.8.4",
+  "version": "0.8.9",
   "title": {
     "zh": "Qwen 联网搜索",
     "en": "Qwen Web Search"
